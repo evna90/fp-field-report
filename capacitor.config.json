@@ -1,0 +1,8 @@
+{
+  "appId": "id.fixparking.fieldreport",
+  "appName": "FP Field Report",
+  "webDir": "dist",
+  "loggingBehavior": "none",
+  "android": { "adjustMarginsForEdgeToEdge": "auto" },
+  "plugins": { "CapacitorSQLite": { "androidIsEncryption": false } }
+}

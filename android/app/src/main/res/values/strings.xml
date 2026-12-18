@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FP Field Report</string>
+    <string name="title_activity_main">FP Field Report</string>
+    <string name="package_name">id.fixparking.fieldreport</string>
+    <string name="custom_url_scheme">id.fixparking.fieldreport</string>
+    <string name="renderer_stopped">Tampilan laporan terhenti</string>
+    <string name="renderer_advice">Android System WebView berhenti. Buka ulang aplikasi dan periksa draft terakhir. Perubahan yang belum tersimpan mungkin hilang. Jika masalah berulang, periksa pembaruan WebView dan ruang kosong. Jangan hapus data aplikasi.</string>
+    <string name="renderer_retry">Buka ulang</string>
+    <string name="renderer_close">Tutup</string>
+</resources>
